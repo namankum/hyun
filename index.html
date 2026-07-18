@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>수빈아</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    background:#ffffff;
+    overflow:hidden;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* 이미지 감싸는 영역 */
+.container{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* 편지 이미지 */
+.container img{
+    width:95vw;
+    height:95vh;
+
+    object-fit:contain;
+
+    display:block;
+}
+
+/* 태블릿 */
+@media (min-width:768px){
+
+    .container img{
+        width:80vw;
+        height:90vh;
+    }
+
+}
+
+/* PC */
+@media (min-width:1200px){
+
+    .container img{
+        width:60vw;
+        height:90vh;
+    }
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://github.com/namankum/hyun/blob/main/%ED%81%90%EC%95%8C.jpg?raw=true" alt="편지">
+
+</div>
+
+</body>
+</html>
